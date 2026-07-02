@@ -1,0 +1,41 @@
+@charset "utf-8";
+
+/* body {
+  background-image: url("fuwafuwa.jpg");
+} */
+
+h2 {
+    background-image: linear-gradient(to right, #ffb6a9, #ffe8e4);
+    padding: 20px;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+/* 共通スタイル */
+div {
+    /* 表示領域 */
+    width: 500px;
+    height: 500px;
+    border: 1px solid #000;
+    margin: 20px;
+    /* 文字 */
+    color: #555;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* 背景画像 */
+    background-image: url("dog.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* cover: 要素全体を覆う */
+.cover {
+    background-size: cover;
+}
+
+/* h1 {
+  background-image: url("dog.jpg");
+} */
